@@ -109,4 +109,4 @@ export default class NoticiaModel {
 
         return data ? new NoticiaModel(data) : null;
     }
-}
+};
