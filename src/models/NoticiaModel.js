@@ -7,6 +7,7 @@ export default class NoticiaModel {
         resumo = null,
         conteudo_completo = null,
         img = null,
+        fonte = null,
         data = null,
         atualizadaEm = null,
         categoria = null,
@@ -18,6 +19,7 @@ export default class NoticiaModel {
         this.resumo = resumo;
         this.conteudo_completo = conteudo_completo;
         this.img = img;
+        this.fonte = fonte;
         this.data = data;
         this.atualizadaEm = atualizadaEm;
         this.categoria = categoria;
@@ -32,6 +34,7 @@ export default class NoticiaModel {
                 resumo: this.resumo,
                 conteudo_completo: this.conteudo_completo,
                 img: this.img,
+                fonte: this.fonte,
                 categoria: this.categoria,
                 publicada: this.publicada,
                 destaque: this.destaque
@@ -47,6 +50,7 @@ export default class NoticiaModel {
                 resumo: this.resumo,
                 conteudo_completo: this.conteudo_completo,
                 img: this.img,
+                fonte: this.fonte,
                 categoria: this.categoria,
                 publicada: this.publicada,
                 destaque: this.destaque
@@ -73,6 +77,13 @@ export default class NoticiaModel {
         if (filtros.categoria) {
             where.categoria = {
                 contains: filtros.categoria,
+                mode: 'insensitive'
+            };
+        }
+
+        if (filtros.fonte) {
+            where.fonte = {
+                contains: filtros.fonte,
                 mode: 'insensitive'
             };
         }
