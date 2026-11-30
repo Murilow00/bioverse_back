@@ -169,7 +169,6 @@ model Administrador {
   atualizadoEm DateTime  @updatedAt
 
   @@map("administrador")
-
 }
 
 model Usuario {
@@ -183,5 +182,3 @@ model Usuario {
 
   @@map("usuarios")
 }
-
-
